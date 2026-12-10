@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.1.1] - Unreleased
+- The module's card on the Setup screen now has its own background, with the dice faces.
+
 ## [1.1.0] - 2026-11-11
 - Colorblind modes: universal (also for deuteranopia and protanopia), tritanopia and achromatopsia palettes, chosen by each player. The colorblind modes also give each die type its own ring style (base solid, skill double, gear dashed).
 - Module language setting: show the module in English or Portuguese, independent of Foundry's language.

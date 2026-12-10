@@ -1,12 +1,13 @@
 {
   "name": "mutant-dices",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Custom dice faces, chat display and dice roller for the Mutant: Year Zero system on Foundry VTT.",
   "type": "module",
   "scripts": {
     "build:faces": "node tools/build-dice-faces.mjs",
-    "build:promo": "node tools/build-promo.mjs"
+    "build:promo": "node tools/build-promo.mjs",
+    "build:cover": "node tools/build-cover.mjs"
   },
   "license": "MIT"
 }
