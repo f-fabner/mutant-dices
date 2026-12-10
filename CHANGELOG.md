@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.1.1] - Unreleased
+## [1.1.1] - 2026-12-10
 - The module's card on the Setup screen now has its own background, with the dice faces.
 
 ## [1.1.0] - 2026-11-11
