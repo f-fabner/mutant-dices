@@ -44,6 +44,10 @@ The `#` is there to label the roll. Sometimes I say: make a Shoot roll, but you'
 
 The idea of the module is to improve readability. If you don't like it and prefer the vanilla look that comes with the system, just disable and uninstall the module, no problem. It comes fully set up: it only changes the interface, and there's nothing for you to configure.
 
+## My other module
+
+I also made the [Mutant Character Generator](https://foundryvtt.com/packages/mutant-character-generator), a character creation module for Mutant: Year Zero, made step by step and easy to follow. If you want to download it, the link is right there.
+
 ## Disclaimer
 
 This module is not official. I'm not being paid for it and I have no interest in being paid. This module is completely free. I made it entirely to improve the experience of my table and my players, because I run active Mutant: Year Zero tables; we're actually playing Mutant: Year Zero Ad Astra. I have no connection with Free League, I didn't use any of their material, and I'm basing everything on what is freely available. All rights belong to them. I'm not charging anything and I don't expect anything in return. I'm just trying to make my life easier and improve how the game looks.

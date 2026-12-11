@@ -167,6 +167,10 @@ npm run build:cover
 
 To publish a version, create a `vX.Y.Z` tag and publish a GitHub Release. The workflow in `.github/workflows/release.yml` builds `module.zip` and `module.json` with the correct version and URLs.
 
+## My other module
+
+I also made the [Mutant Character Generator](https://foundryvtt.com/packages/mutant-character-generator), a character creation module for Mutant: Year Zero, made step by step and easy to follow. If you want to download it, the link is right there.
+
 ## Disclaimer
 
 - **Unofficial.** Mutant Dices is an unofficial, fan-made module. It is not affiliated with, endorsed, sponsored or approved by Free League Publishing (Fria Ligan AB).
